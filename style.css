@@ -1,0 +1,9 @@
+body{
+    background-color: lightblue;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+button{
+    border-color: lightsteelblue;
+    background-color: lightsteelblue;
+}
